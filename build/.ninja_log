@@ -1,0 +1,17 @@
+# ninja log v7
+4	393	8199990316340401	CMakeFiles/01-basics.dir/exercises/01_basics/main.cpp.obj	d3b579b79cbb192b
+394	526	8199990320230432	01-basics.exe	e8df80d4591ae4f8
+2	162	8200173557923739	build.ninja	9f70ddbe1532baab
+2	162	8200173557883726	C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/cmake_install.cmake	9f70ddbe1532baab
+2	386	8199990892567590	CMakeFiles/01_initialization.dir/exercises/01_basics/01_initialization.cpp.obj	9d74883390e74f4e
+12	393	8199990892667608	CMakeFiles/02_type_deduction.dir/exercises/01_basics/02_type_deduction.cpp.obj	cded7a88f7d02a9f
+387	525	8199990896417616	01_initialization.exe	8e3c10f9fc3f731d
+393	525	8199990896477602	02_type_deduction.exe	2b42fbc2fc918495
+4	400	8200153241985092	CMakeFiles/03_constants.dir/exercises/01_basics/03_constants.cpp.obj	2ed82932853b3f22
+401	545	8200153245955087	03_constants.exe	300c3aadbcb4cc45
+4	363	8200167351896028	CMakeFiles/01_buffer_calculator.dir/challenges/01_buffer_calculator.cpp.obj	76af703b49e4fb58
+363	487	8200167355486027	01_buffer_calculator.exe	7823cfcdc25faa74
+2	129	8200173557923739	build.ninja	9f70ddbe1532baab
+2	129	8200173557923739	C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/cmake_install.cmake	9f70ddbe1532baab
+4	440	8200173558163743	CMakeFiles/04_Strings.dir/exercises/01_basics/04_Strings.cpp.obj	95d1d5a4a46fce3b
+441	641	8200173562523747	04_Strings.exe	6fad2c10e9d06279

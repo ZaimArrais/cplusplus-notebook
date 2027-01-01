@@ -1,0 +1,7 @@
+C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/CMakeFiles/01_initialization.dir
+C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/CMakeFiles/02_type_deduction.dir
+C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/CMakeFiles/03_constants.dir
+C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/CMakeFiles/04_Strings.dir
+C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/CMakeFiles/01_buffer_calculator.dir
+C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/CMakeFiles/edit_cache.dir
+C:/Users/User/Desktop/Pet_Projects/C++_Learning/build/CMakeFiles/rebuild_cache.dir
